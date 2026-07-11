@@ -61,7 +61,6 @@ Use only the artifacts needed for the current task. Start from the named request
 
 - [AGENTS.md](AGENTS.md) is the repository-wide entrypoint for agent instructions.
 - [Contract-First Delivery Guidance](.agents/contract-first-delivery.md) contains the detailed operating instructions for agents working in this repository.
-- [Contract-First Agentic Delivery presentation](docs/Contract-First%20Agentic%20Delivery.pptx) provides a concise visual introduction to the method.
 
 ## Intended Use
 
