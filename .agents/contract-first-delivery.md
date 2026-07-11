@@ -102,6 +102,44 @@ For implementation, cleanup, review, or planning work, keep repository discovery
 - Do not bundle adjacent improvements into the current slice unless they are required for correctness.
 - Treat previous chat conclusions as non-durable until they are represented in a repo-owned artifact or repeated explicitly by the user.
 
+## Documentation Tiers
+
+Use documentation tiers to decide what to read. Start with hot-path documents, add warm documents only when they clarify the requested work, and use cold documents only when explicitly requested or when the other tiers are insufficient.
+
+### Hot Path Documents
+
+Hot-path documents are the default context for implementation and should be read first and kept current:
+
+- The root `AGENTS.md` and the repository guidance it names.
+- The explicit user request, named delivery plan, issue, review finding, or requirement.
+- The canonical development-process guidance for workflow or process changes, when it exists.
+- The canonical change-intake artifact for new requirements or sequencing changes, when it exists.
+- The affected module or feature README.
+- Directly relevant contracts, schemas, APIs, implementation entry points, or tests.
+- The applicable status document when implementation order, readiness, risk, or evidence status matters.
+
+### Warm Documents
+
+Warm documents provide supporting context. Read them only when they help interpret the requested work:
+
+- The parent delivery plan or current roadmap.
+- Known limitations and current release notes.
+- The immediately adjacent versioned delivery plans.
+- Related architecture decisions or design notes.
+- Cross-module contracts that the affected context directly consumes.
+
+### Cold Documents
+
+Cold documents are historical, narrative, exploratory, or broad background. Avoid reading them for routine implementation unless the user requests them or hot and warm documents do not provide enough context:
+
+- Old completed or superseded plans.
+- Historical milestone write-ups and archived status reports.
+- Broad vision documents when the current plan already defines the relevant product boundary.
+- Deprecated architecture notes.
+- Exploratory research and design discussions.
+
+When creating or tightening a delivery-plan slice, include an `Agent Context Budget` that identifies the hot-path documents, optional warm documents, cold documents to avoid, expected touch points, required and conditional verification, and explicit out-of-scope areas.
+
 ## Documentation and Status
 
 - Update documentation when requirements, decisions, risks, verification results, or readiness change.
